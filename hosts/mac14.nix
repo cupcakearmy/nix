@@ -26,6 +26,7 @@
       "blender"
       "freelens"
       "tailscale-app"
+      "kicad"
     ];
     pkgs =
       pkgs: with pkgs; [
