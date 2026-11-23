@@ -31,6 +31,7 @@ let
         ".agents" = link "files/agents";
         ".config/opencode/AGENTS.md" = link "secrets/opencode/AGENTS.md";
         ".config/tinycast/settings.json" = link "files/tinycast/settings.json";
+        ".config/starship.toml" = link "files/starship.toml";
 
         # Read Only
         ".config/ghostty/config".source = ../files/ghostty/config;
