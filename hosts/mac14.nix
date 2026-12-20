@@ -2,7 +2,6 @@
   username = "cupcakearmy";
   hostName = "mac14";
   platform = "aarch64-darwin";
-  sshKey = "legba";
 
   extras = {
     casks = [
@@ -27,6 +26,8 @@
       "freelens"
       "tailscale-app"
       "kicad"
+      "blackhole-2ch"
+      "rclone-ui"
     ];
     pkgs =
       pkgs: with pkgs; [

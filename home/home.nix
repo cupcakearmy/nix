@@ -32,6 +32,7 @@ let
         ".config/opencode/AGENTS.md" = link "secrets/opencode/AGENTS.md";
         ".config/tinycast/settings.json" = link "files/tinycast/settings.json";
         ".config/starship.toml" = link "files/starship.toml";
+        ".ssh/config" = link "secrets/ssh/config.${host.hostName}";
 
         # Read Only
         ".config/ghostty/config".source = ../files/ghostty/config;
@@ -40,11 +41,6 @@ let
         ".gitconfig.local".source = ../secrets/git/config.${host.hostName};
         ".config/lazygit/config.yml".source = ../files/lazygit/config.yaml;
         ".config/lazydocker/config.yml".source = ../files/lazydocker/config.yml;
-
-        # Secrets
-        ".ssh/config".text = builtins.replaceStrings [ "@SSH_KEY@" ] [ host.sshKey ] (
-          builtins.readFile ../secrets/ssh/config.template
-        );
       };
 
       shellAliases = {
