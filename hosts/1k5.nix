@@ -9,12 +9,11 @@
       "linear"
       "miro"
       "loom"
-      "cursor"
       "bruno"
       "slack"
       "discord"
       "1password"
-      "beekeeper-studio"
+      "claude"
     ];
     pkgs =
       pkgs: with pkgs; [
@@ -23,6 +22,7 @@
         google-cloud-sdk
         stripe-cli
         _1password-cli
+        pi-coding-agent
       ];
   };
 }
