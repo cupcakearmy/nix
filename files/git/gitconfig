@@ -16,6 +16,7 @@
 	sort = -committerdate
 [alias]
 	fpush = push --force-with-lease
+	rsu = !git fetch && git reset --hard @{upstream}
 
 # Signing
 [tag]
